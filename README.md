@@ -1,7 +1,9 @@
 # Introduction
-* In order to convert casual riders to annual members and increase the company's revenue, I was asked to identify differentiating patterns between the two cohorts and recommend marketing strategies accordingly.
-*	I was provided with a database of 12 months of usage by members and casual users, where each row is one ride, along with its timestamps, start/end locations (by station name and coordinates), bike type, user type, and ride length.
-* The data was cleaned by trimming whitespaces, fixing typos in values, casting values to their intended types, and removing duplicate records. 
+* This is a case study of a fictional bike-share company Cyclistic in Chicago, interested in converting casual riders (who purchase a daily or weekly passes) to annual members.
+* I was asked to identify differentiating patterns between casual riders and members and recommend marketing strategies accordingly.
+*	I was provided with a database of 12 months of usage by members and casual riders, where each row is one ride along with its timestamps, start/end locations (by station name and coordinates), bike type, user type, and ride length.
+* I cleaned the data by trimming whitespaces, fixing typos in values, casting values to their intended types, and removing duplicate records.
+* Below are the descriptions of the data considered, the main findings, and recommendations that follow the findings. 
 
 # Extracted Data
 The following metrics were considered:
